@@ -1,5 +1,51 @@
 // Publications section
-// No inline style="..." attributes existed in the extracted Publications range,
-// so there are no styles to migrate into semantic classes here.
-// (HTML attributes like width="100%", autoplay, loop, muted, playsinline are
-// not CSS styles and were intentionally left inline on the <video>/<img> tags.)
+
+// Selected / All toggle. Default view is "selected"; the filter is pure CSS
+// (general-sibling selector), so all papers stay in the HTML for crawlers.
+// Heading row with the Selected/All toggle.
+.pub-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;   // mobile: heading left, toggle right
+  gap: 1em;
+
+  @include breakpoint($medium) {
+    justify-content: flex-start;      // desktop: side by side with a gap
+    gap: 1.25em;
+  }
+}
+
+.pub-toggle {
+  display: inline-flex;
+  flex-shrink: 0;
+  position: relative;
+  top: -0.2em;  // optical lift: baseline alignment sits slightly low next to the serif heading
+  border: 1px solid #d6d3cf;
+  border-radius: 999px;
+  padding: 2px;
+  background: #faf9f7;
+}
+
+.pub-toggle-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: $primary-color;
+  font: inherit;
+  font-size: 0.8em;
+  padding: 0.25em 0.95em;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+
+  &:hover { color: #222; }
+
+  &.is-active {
+    background: $primary-color;
+    color: #fff;
+  }
+}
+
+.pub-header[data-view="selected"] ~ .pub:not(.selected) {
+  display: none;
+}

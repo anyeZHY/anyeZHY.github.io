@@ -59,6 +59,7 @@
 
 <!-- Genesis -->
 [Genesis]: https://genesis-ai.company/
+[Genesis AI]: https://genesis-ai.company/
 [Pengsheng Guo]: https://psguo.github.io/
 [Tsun-Hsuan Wang]: https://zswang666.github.io/
 [Yi-Ling Qiao]: https://ylqiao.net/

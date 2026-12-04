@@ -1,6 +1,12 @@
-# Publications
+<div class="pub-header" id="pub-toggle" data-view="selected">
+  <h1 id="publications">Publications</h1>
+  <div class="pub-toggle" role="group" aria-label="Publication filter">
+    <button type="button" class="pub-toggle-btn is-active" data-view="selected" aria-pressed="true">Selected</button>
+    <button type="button" class="pub-toggle-btn" data-view="all" aria-pressed="false">All</button>
+  </div>
+</div>
 
-<div class='paper-box'>
+<div class='paper-box pub selected'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">NeurIPS 2026</div>
@@ -21,108 +27,7 @@
   </div>
 </div>
 
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">NeurIPS 2026</div>
-      <img src='https://raw.githubusercontent.com/UMass-Embodied-AGI/SyncWorld/main/teaser.png' alt="SyncWorld teaser" width="100%">
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-  **SyncWorld: Visual Calibration Enables World Models as Zero-Shot Simulators**
-
-  [Yuncong Yang], [Zhengtao Han], [Furkan Özyurt], [Zeyuan Yang], [Han Yang], [Junyi Cao], <strong class="paper-author-self">Haoyu Zhen</strong>, [Yilun Du], [Chuang Gan]
-
-  [PDF](https://arxiv.org/pdf/2609.09155)｜[Project](https://umass-embodied-agi.github.io/SyncWorld/)｜[Code](https://github.com/UMass-Embodied-AGI/SyncWorld)
-
-  [![GitHub Stars](https://img.shields.io/github/stars/UMass-Embodied-AGI/SyncWorld?style=social)](https://github.com/UMass-Embodied-AGI/SyncWorld/stargazers)
-
-  <b><hover-mark>NeurIPS 2026 <span class="red">(Oral)</span></hover-mark></b>
-
-  </div>
-</div>
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">ECCV 2026</div>
-      <img src='https://arxiv.org/html/2603.22279v1/x1.png' alt="3D-Layout-R1 teaser" width="100%">
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-  **3D-Layout-R1: Structured Reasoning for Language-Instructed Spatial Editing**
-
-  <strong class="paper-author-self">Haoyu Zhen</strong>, [Xiaolong Li], [Yilin Zhao], [Han Zhang], [Sifei Liu], [Kaichun Mo], [Chuang Gan], [Subhashree Radhakrishnan]
-
-  [arXiv](https://arxiv.org/abs/2603.22279)
-
-  **ECCV 2026**
-
-  </div>
-</div>
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">ECCV 2026</div>
-      <img src='https://fast-spatial-memory.github.io/static/images/model.png' alt="Fast Spatial Memory teaser" width="100%">
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-  **Fast Spatial Memory with Elastic Test-Time Training**
-
-  [Ziqiao Ma], [Xueyang Yu], <strong class="paper-author-self">Haoyu Zhen</strong>, [Yuncong Yang], [Joyce Chai], [Chuang Gan]
-
-  [arXiv](https://arxiv.org/abs/2604.07350)｜[Project](https://fast-spatial-memory.github.io/)｜[Code](https://github.com/Mars-tin/fast-spatial-mem)｜[Blog](https://mars-tin.github.io/blogs/posts/elastic_ttt.html)
-
-  [![GitHub Stars](https://img.shields.io/github/stars/Mars-tin/fast-spatial-mem?style=social)](https://github.com/Mars-tin/fast-spatial-mem/stargazers) [![](https://img.shields.io/github/forks/Mars-tin/fast-spatial-mem?style=social)](https://github.com/Mars-tin/fast-spatial-mem/forks?include=active%2Cinactive) <a href="https://huggingface.co/marstin/fast-spatial-mem"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Fast%20Spatial%20Memory-FFD21E?style=flat&labelColor=f6f6f6"></a>
-
-  **ECCV 2026**
-
-  </div>
-</div>
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">arXiv 2026</div>
-      <img src='https://arxiv.org/html/2606.04264v1/x1.png' alt="UniCanvas teaser" width="100%">
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-  **UniCanvas: A Diffusion-base Unified Model for Text-in-Image Joint Generation**
-
-  [Zeyuan Yang], [Hao-Wei Chen], [Xueyang Yu], [Yuncong Yang], <strong class="paper-author-self">Haoyu Zhen</strong>, [Ziqiao Ma], [Maohao Shen], [Chuang Gan]
-
-  [arXiv](https://arxiv.org/abs/2606.04264)
-
-  <b><hover-mark><span class="red">Best Paper</span> @ A2A-MML Workshop, CVPR 2026</hover-mark></b>
-
-  **arXiv 2026**
-
-  </div>
-</div>
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">RSS 2026</div>
-      <img src='https://ghost-human-demo.github.io/figs/ghost-teaser.png' alt="GHOST teaser" width="100%">
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-  **GHOST: Hierarchical Sub-Goal Policies for Generalizing Robot Manipulation**
-
-  [Sriram Krishna], [Ben Eisner], [Haotian Zhan], [Ying Yuan], <strong class="paper-author-self">Haoyu Zhen</strong>, [Chuang Gan], [Shubham Tulsiani], [David Held]
-
-  [PDF](https://ghost-human-demo.github.io/ghost.pdf)｜[Project](https://ghost-human-demo.github.io/)｜[Code](https://github.com/r-pad/lfd3d)
-
-  **Robotics: Science and Systems (RSS) 2026**
-
-  </div>
-</div>
-
-<div class='paper-box'>
+<div class='paper-box pub selected'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">ICCV 2025</div>
@@ -145,7 +50,106 @@
   </div>
 </div>
 
-<div class='paper-box'>
+<div class='paper-box pub selected'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">NeurIPS 2026</div>
+      <img src='https://raw.githubusercontent.com/UMass-Embodied-AGI/SyncWorld/main/teaser.png' alt="SyncWorld teaser" width="100%">
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+  **SyncWorld: Visual Calibration Enables World Models as Zero-Shot Simulators**
+
+  [Yuncong Yang], [Zhengtao Han], [Furkan Özyurt], [Zeyuan Yang], [Han Yang], [Junyi Cao], <strong class="paper-author-self">Haoyu Zhen</strong>, [Yilun Du], [Chuang Gan]
+
+  [PDF](https://arxiv.org/pdf/2609.09155)｜[Project](https://umass-embodied-agi.github.io/SyncWorld/)｜[Code](https://github.com/UMass-Embodied-AGI/SyncWorld)
+
+  [![GitHub Stars](https://img.shields.io/github/stars/UMass-Embodied-AGI/SyncWorld?style=social)](https://github.com/UMass-Embodied-AGI/SyncWorld/stargazers)
+
+  <b><hover-mark>NeurIPS 2026 <span class="red">(Oral)</span></hover-mark></b>
+
+  </div>
+</div>
+
+<div class='paper-box pub selected'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">ECCV 2026</div>
+      <img src='https://arxiv.org/html/2603.22279v1/x1.png' alt="3D-Layout-R1 teaser" width="100%">
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+  **3D-Layout-R1: Structured Reasoning for Language-Instructed Spatial Editing**
+
+  <strong class="paper-author-self">Haoyu Zhen</strong>, [Xiaolong Li], [Yilin Zhao], [Han Zhang], [Sifei Liu], [Kaichun Mo], [Chuang Gan], [Subhashree Radhakrishnan]
+
+  [arXiv](https://arxiv.org/abs/2603.22279)
+
+  **ECCV 2026**
+
+  </div>
+</div>
+
+<div class='paper-box pub'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">ECCV 2026</div>
+      <img src='https://fast-spatial-memory.github.io/static/images/model.png' alt="Fast Spatial Memory teaser" width="100%">
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+  **Fast Spatial Memory with Elastic Test-Time Training**
+
+  [Ziqiao Ma], [Xueyang Yu], <strong class="paper-author-self">Haoyu Zhen</strong>, [Yuncong Yang], [Joyce Chai], [Chuang Gan]
+
+  [arXiv](https://arxiv.org/abs/2604.07350)｜[Project](https://fast-spatial-memory.github.io/)｜[Code](https://github.com/Mars-tin/fast-spatial-mem)｜[Blog](https://mars-tin.github.io/blogs/posts/elastic_ttt.html)
+
+  [![GitHub Stars](https://img.shields.io/github/stars/Mars-tin/fast-spatial-mem?style=social)](https://github.com/Mars-tin/fast-spatial-mem/stargazers) [![](https://img.shields.io/github/forks/Mars-tin/fast-spatial-mem?style=social)](https://github.com/Mars-tin/fast-spatial-mem/forks?include=active%2Cinactive) <a href="https://huggingface.co/marstin/fast-spatial-mem"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Fast%20Spatial%20Memory-FFD21E?style=flat&labelColor=f6f6f6"></a>
+
+  **ECCV 2026**
+
+  </div>
+</div>
+
+<div class='paper-box pub'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">arXiv 2026</div>
+      <img src='https://arxiv.org/html/2606.04264v1/x1.png' alt="UniCanvas teaser" width="100%">
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+  **UniCanvas: A Diffusion-base Unified Model for Text-in-Image Joint Generation**
+
+  [Zeyuan Yang], [Hao-Wei Chen], [Xueyang Yu], [Yuncong Yang], <strong class="paper-author-self">Haoyu Zhen</strong>, [Ziqiao Ma], [Maohao Shen], [Chuang Gan]
+
+  [arXiv](https://arxiv.org/abs/2606.04264)
+
+  <b><hover-mark><span class="red">Best Paper</span> @ A2A-MML Workshop, CVPR 2026</hover-mark></b>
+
+  </div>
+</div>
+
+<div class='paper-box pub'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">RSS 2026</div>
+      <img src='https://ghost-human-demo.github.io/figs/ghost-teaser.png' alt="GHOST teaser" width="100%">
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+  **GHOST: Hierarchical Sub-Goal Policies for Generalizing Robot Manipulation**
+
+  [Sriram Krishna], [Ben Eisner], [Haotian Zhan], [Ying Yuan], <strong class="paper-author-self">Haoyu Zhen</strong>, [Chuang Gan], [Shubham Tulsiani], [David Held]
+
+  [PDF](https://ghost-human-demo.github.io/ghost.pdf)｜[Project](https://ghost-human-demo.github.io/)｜[Code](https://github.com/r-pad/lfd3d)
+
+  **Robotics: Science and Systems (RSS) 2026**
+
+  </div>
+</div>
+
+<div class='paper-box pub'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">ICCV 2025</div>
@@ -165,7 +169,7 @@
   </div>
 </div>
 
-<div class='paper-box'>
+<div class='paper-box pub selected'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">ICML 2024</div>
@@ -188,7 +192,7 @@
   </div>
 </div>
 
-<div class='paper-box'>
+<div class='paper-box pub selected'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">NeurIPS 2023</div>
@@ -211,7 +215,7 @@
   </div>
 </div>
 
-<div class='paper-box'>
+<div class='paper-box pub'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">NeurIPS 2023</div>
@@ -227,7 +231,7 @@
   </div>
 </div>
 
-<div class='paper-box'>
+<div class='paper-box pub'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">3DV 2024</div>
@@ -249,7 +253,7 @@
   </div>
 </div>
 
-<div class='paper-box'>
+<div class='paper-box pub'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">ICCV 2023</div>
@@ -267,7 +271,7 @@
   </div>
 </div>
 
-<div class='paper-box'>
+<div class='paper-box pub'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">ICML 2023</div>
@@ -284,3 +288,20 @@
   **ICML 2023**
   </div>
 </div>
+
+<script>
+  (function () {
+    var t = document.getElementById('pub-toggle');
+    if (!t) return;
+    t.addEventListener('click', function (e) {
+      var b = e.target.closest('.pub-toggle-btn');
+      if (!b) return;
+      t.setAttribute('data-view', b.dataset.view);
+      t.querySelectorAll('.pub-toggle-btn').forEach(function (x) {
+        var on = x === b;
+        x.classList.toggle('is-active', on);
+        x.setAttribute('aria-pressed', on);
+      });
+    });
+  })();
+</script>
