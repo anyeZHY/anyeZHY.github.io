@@ -1,13 +1,20 @@
 // Publications section
+//
+// Selected / All toggle. Default view is "selected"; the filter itself is pure
+// CSS (general-sibling selector), so all papers stay in the HTML for crawlers.
+// Motion: the "Selected" word slides in/out of the heading, the toggle pill
+// slides, and paper boxes morph via the View Transitions API (JS, progressive).
 
-// Selected / All toggle. Default view is "selected"; the filter is pure CSS
-// (general-sibling selector), so all papers stay in the HTML for crawlers.
+$pub-ease: cubic-bezier(0.2, 0, 0, 1);
+
 // Heading row with the Selected/All toggle.
 .pub-header {
   display: flex;
   align-items: baseline;
   justify-content: space-between;   // mobile: heading left, toggle right
-  gap: 1em;
+  gap: 0.75em;
+
+  h1 { min-width: 0; }  // phone heading size is set globally in _base.scss
 
   @include breakpoint($medium) {
     justify-content: flex-start;      // desktop: side by side with a gap
@@ -15,8 +22,30 @@
   }
 }
 
+// "Selected " prefix: collapses its width (0fr <-> 1fr) and fades.
+// clip-path rather than overflow keeps the heading's text baseline intact.
+.pub-sel {
+  display: inline-grid;
+  grid-template-columns: 1fr;
+  transition: grid-template-columns 0.45s $pub-ease, opacity 0.3s ease;
+}
+
+.pub-sel-inner {
+  min-width: 0;
+  white-space: nowrap;
+  clip-path: inset(-0.3em 0 -0.3em 0);
+  transition: transform 0.45s $pub-ease;
+}
+
+.pub-header[data-view="all"] {
+  .pub-sel { grid-template-columns: 0fr; opacity: 0; }
+  .pub-sel-inner { transform: translateX(-0.4em); }
+}
+
+// Segmented toggle with a sliding pill.
 .pub-toggle {
-  display: inline-flex;
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr;
   flex-shrink: 0;
   position: relative;
   top: -0.2em;  // optical lift: baseline alignment sits slightly low next to the serif heading
@@ -24,28 +53,76 @@
   border-radius: 999px;
   padding: 2px;
   background: #faf9f7;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    bottom: 2px;
+    left: 2px;
+    width: calc(50% - 2px);
+    border-radius: 999px;
+    background: $primary-color;
+    transition: transform 0.35s $pub-ease;
+  }
+}
+
+.pub-header[data-view="all"] .pub-toggle::before {
+  transform: translateX(100%);
 }
 
 .pub-toggle-btn {
+  position: relative;  // above the pill
   appearance: none;
   border: 0;
   background: transparent;
   color: $primary-color;
   font: inherit;
   font-size: 0.8em;
-  padding: 0.25em 0.95em;
+  padding: 0.25em 0.7em;
+
+  @include breakpoint($medium) { padding: 0.25em 0.95em; }
   border-radius: 999px;
   cursor: pointer;
-  transition: background 0.15s, color 0.15s;
+  transition: color 0.25s ease;
 
   &:hover { color: #222; }
-
-  &.is-active {
-    background: $primary-color;
-    color: #fff;
-  }
+  &.is-active { color: #fff; }
 }
 
 .pub-header[data-view="selected"] ~ .pub:not(.selected) {
   display: none;
+}
+
+// View Transitions: boxes that stay glide to their new position; papers that
+// appear rise in, papers that leave fade out. The header animates live (CSS
+// transitions above), so its snapshot crossfade is turned off.
+::view-transition-group(*) {
+  animation-duration: 0.45s;
+  animation-timing-function: $pub-ease;
+}
+
+::view-transition-old(pub-header) { display: none; }
+::view-transition-new(pub-header) { animation: none; }
+
+::view-transition-new(*):only-child {
+  animation: pub-enter 0.45s $pub-ease both;
+}
+
+::view-transition-old(*):only-child {
+  animation: pub-exit 0.25s ease both;
+}
+
+@keyframes pub-enter {
+  from { opacity: 0; transform: translateY(10px); }
+}
+
+@keyframes pub-exit {
+  to { opacity: 0; transform: scale(0.98); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pub-sel, .pub-sel-inner, .pub-toggle::before, .pub-toggle-btn {
+    transition: none;
+  }
 }

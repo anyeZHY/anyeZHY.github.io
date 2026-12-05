@@ -1,5 +1,5 @@
 <div class="pub-header" id="pub-toggle" data-view="selected">
-  <h1 id="publications">Publications</h1>
+  <h1 id="publications"><span class="pub-sel"><span class="pub-sel-inner">Selected&nbsp;</span></span>Publications</h1>
   <div class="pub-toggle" role="group" aria-label="Publication filter">
     <button type="button" class="pub-toggle-btn is-active" data-view="selected" aria-pressed="true">Selected</button>
     <button type="button" class="pub-toggle-btn" data-view="all" aria-pressed="false">All</button>
@@ -293,15 +293,31 @@
   (function () {
     var t = document.getElementById('pub-toggle');
     if (!t) return;
-    t.addEventListener('click', function (e) {
-      var b = e.target.closest('.pub-toggle-btn');
-      if (!b) return;
-      t.setAttribute('data-view', b.dataset.view);
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var canVT = typeof document.startViewTransition === 'function' && !reduce;
+
+    // Stable names let the browser morph each paper box between the two views.
+    if (canVT) {
+      t.style.viewTransitionName = 'pub-header';
+      document.querySelectorAll('.pub').forEach(function (el, i) {
+        el.style.viewTransitionName = 'pub-' + i;
+      });
+    }
+
+    function apply(view) {
+      t.setAttribute('data-view', view);
       t.querySelectorAll('.pub-toggle-btn').forEach(function (x) {
-        var on = x === b;
+        var on = x.dataset.view === view;
         x.classList.toggle('is-active', on);
         x.setAttribute('aria-pressed', on);
       });
+    }
+
+    t.addEventListener('click', function (e) {
+      var b = e.target.closest('.pub-toggle-btn');
+      if (!b || b.dataset.view === t.getAttribute('data-view')) return;
+      if (canVT) document.startViewTransition(function () { apply(b.dataset.view); });
+      else apply(b.dataset.view);
     });
   })();
 </script>
